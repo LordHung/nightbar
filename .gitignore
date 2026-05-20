@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+release/
+*.xcodeproj/
+nightbar/Resources/Info.plist
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# Build outputs
+DerivedData/
+build/
